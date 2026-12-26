@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "registry_version": "2026-12-26T13:45:31Z",
+  "registry_version": "2026-12-26T14:31:14Z",
   "ttl_seconds": 21600,
   "providers": [],
   "iptv_servers": [],
   "app_update": {
-    "version_code": 17,
-    "version_name": "1.0.16",
-    "apk_url": "https://github.com/wardattech/a7sn-iptv-releases/releases/download/v1.0.16/A7SN-IPTV-1.0.16.apk",
-    "sha256": "c311ec6c724f22c5aee2bd1f3d7839014a1dbbf559d6d689c84cbd0a3e1fbf6e",
-    "notes": "النسخة 1.0.16"
+    "version_code": 18,
+    "version_name": "1.0.17",
+    "apk_url": "https://github.com/wardattech/a7sn-iptv-releases/releases/download/v1.0.17/A7SN-IPTV-1.0.17.apk",
+    "sha256": "4734f0006b3e9cf5059eac589abff2102df1ab7a55a92965ae3946a18fbf9ceb",
+    "notes": "النسخة 1.0.17"
   },
-  "latest_app_version": "1.0.16",
-  "generated_at": "2026-12-26T13:45:31Z"
+  "latest_app_version": "1.0.17",
+  "generated_at": "2026-12-26T14:31:14Z"
 }
